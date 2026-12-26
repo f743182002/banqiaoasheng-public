@@ -1,0 +1,268 @@
+{
+ "community/麗寶丹麥琥珀": {
+  "name": "麗寶丹麥琥珀",
+  "subtitle": "2 棟（B棟 19 層住宅・A棟 17 層事務所為主）",
+  "area": "新北市板橋區・華江一路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/昇陽天廈": {
+  "name": "昇陽天廈",
+  "subtitle": "共5棟住商大樓",
+  "area": "新北市板橋區・莊敬路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/捷和藍京": {
+  "name": "捷和藍京",
+  "subtitle": "一棟地上 24 層、三組梯間的住宅商辦大樓",
+  "area": "新北市板橋區・民生路二段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/龍鳳雙星": {
+  "name": "龍鳳雙星",
+  "subtitle": "兩棟 28 層住宅大樓",
+  "area": "新北市板橋區・新海路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/千禧園社區": {
+  "name": "千禧園社區",
+  "subtitle": "地上15層・地下4層・全案179戶的社區大樓",
+  "area": "新北市板橋區・莒光路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/信義嘉和": {
+  "name": "信義嘉和",
+  "subtitle": "15層住宅大樓",
+  "area": "新北市板橋區・藝文街",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/信義嘉品": {
+  "name": "信義嘉品",
+  "subtitle": "24層住商大樓",
+  "area": "新北市板橋區・藝文街",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/達永冬慶": {
+  "name": "達永冬慶",
+  "subtitle": "23 層鋼骨鋼筋混凝土住宅大樓",
+  "area": "新北市板橋區・文化路二段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/馥華沐白": {
+  "name": "馥華沐白",
+  "subtitle": "20層住宅大樓",
+  "area": "新北市板橋區・永翠路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/高妍植": {
+  "name": "高妍植",
+  "subtitle": "24層住宅大樓",
+  "area": "新北市板橋區・板城路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/國家文化館": {
+  "name": "國家文化館",
+  "subtitle": "三棟 20 層住宅大樓",
+  "area": "新北市板橋區・文化路二段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/新樸文藝": {
+  "name": "新樸文藝",
+  "subtitle": "13層住宅大樓",
+  "area": "新北市板橋區・藝文一街",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/新潤青峰": {
+  "name": "新潤青峰",
+  "subtitle": "15層住宅大樓",
+  "area": "新北市板橋區・永翠路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/歡喜市": {
+  "name": "歡喜市",
+  "subtitle": "15層住宅大樓",
+  "area": "新北市板橋區・藝文街",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/柏克萊公園": {
+  "name": "柏克萊公園",
+  "subtitle": "17層住宅大樓",
+  "area": "新北市板橋區・藝文街",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/永翠漾": {
+  "name": "永翠漾",
+  "subtitle": "15層住宅大樓",
+  "area": "新北市板橋區・香社一路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/興富發大悅": {
+  "name": "興富發大悅",
+  "subtitle": "19層住宅大樓",
+  "area": "新北市板橋區・藝文街",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/鑽石名門": {
+  "name": "鑽石名門",
+  "subtitle": "27 層住宅大樓",
+  "area": "新北市中和區・中正路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/新濠一滙": {
+  "name": "新濠一滙",
+  "subtitle": "建築模型・動態日照・步行交通",
+  "area": "新北市板橋區・環河西路四段699巷",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/春池宇宙光": {
+  "name": "春池宇宙光",
+  "subtitle": "31 層住宅大樓",
+  "area": "新北市板橋區・民生路三段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/馥華艾美": {
+  "name": "馥華艾美",
+  "subtitle": "46 層鋼骨住宅大樓",
+  "area": "新北市板橋區・中山路一段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/民生捷座": {
+  "name": "民生捷座",
+  "subtitle": "28 層住宅大樓",
+  "area": "新北市板橋區・民生路三段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/昇陽文化廳": {
+  "name": "昇陽文化廳",
+  "subtitle": "2 棟 31 層大樓",
+  "area": "新北市板橋區・民生路三段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/新巨蛋": {
+  "name": "新巨蛋",
+  "subtitle": "46 層鋼骨大樓・A～D 4 棟（登記為 1 幢）・民國99年7月完工",
+  "area": "新北市板橋區・文化路一段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/欣璞綻": {
+  "name": "欣璞綻",
+  "subtitle": "25 層住宅大樓・民國112年6月完工",
+  "area": "新北市板橋區・民生路二段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/健華新城": {
+  "name": "健華新城",
+  "subtitle": "10 棟 14 層住宅大樓",
+  "area": "新北市板橋區・文化路一段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/三輝歌劇苑": {
+  "name": "三輝歌劇苑",
+  "subtitle": "1幢3棟住宅大樓",
+  "area": "新北市板橋區・文化路一段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/新板圖": {
+  "name": "新板圖",
+  "subtitle": "莊敬路巷內的住宅社區",
+  "area": "新北市板橋區・莊敬路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/綠如意": {
+  "name": "綠如意",
+  "subtitle": "中庭綠意與地下停車空間",
+  "area": "新北市板橋區・莊敬路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/文化勳章": {
+  "name": "文化勳章",
+  "subtitle": "文化路二段的住辦混合社區",
+  "area": "新北市板橋區・文化路二段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/高閣": {
+  "name": "高閣",
+  "subtitle": "A、B棟 19 層、C棟 18 層住宅大樓",
+  "area": "新北市板橋區・莊敬路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/鑑築": {
+  "name": "鑑築",
+  "subtitle": "14層住宅大樓",
+  "area": "新北市板橋區・莊敬路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/榮耀交響曲": {
+  "name": "榮耀交響曲",
+  "subtitle": "15層住宅大樓",
+  "area": "新北市板橋區・萬板路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/大禾": {
+  "name": "大禾",
+  "subtitle": "18層住宅大樓",
+  "area": "新北市板橋區・藝文街",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/文化風華": {
+  "name": "文化風華",
+  "subtitle": "2 棟地上 15 層住宅大樓",
+  "area": "新北市板橋區・文化路二段",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/聯上匯翠": {
+  "name": "聯上匯翠",
+  "subtitle": "2 棟 19 層住辦混合大樓",
+  "area": "新北市板橋區・華江一路",
+  "updated": "2026-12-24",
+  "status": "社區分析"
+ },
+ "community/久泰翠品": {
+  "name": "久泰翠品",
+  "subtitle": "2 棟地上 15 層住宅大樓",
+  "area": "新北市板橋區・華江一路",
+  "updated": "2026-12-25",
+  "status": "社區分析"
+ },
+ "community/雙江翠": {
+  "name": "雙江翠",
+  "subtitle": "2 棟地上 15 層住宅大樓",
+  "area": "新北市板橋區・華江一路",
+  "updated": "2026-12-25",
+  "status": "社區分析"
+ }
+}

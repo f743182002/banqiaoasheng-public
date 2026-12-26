@@ -1,0 +1,28 @@
+User-agent: *
+Allow: /
+
+# AI 搜尋與 AI 助理爬蟲：明確允許（2026-11-03）
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Google-Extended
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Applebot-Extended
+# Meta AI（含 Muse 模型）：2026-12-14 放行
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: meta-webindexer
+User-agent: FacebookBot
+# Grok（xAI）與 Bing（Copilot）：2026-12-14 放行
+User-agent: GrokBot
+User-agent: xAI-Bot
+User-agent: Grok-DeepSearch
+User-agent: Bingbot
+User-agent: BingPreview
+Allow: /
+
+Sitemap: https://banqiaoasheng.com/sitemap.xml
